@@ -1,0 +1,55 @@
+{
+  "users": [
+    {
+      "email": "admin@system.com",
+      "password": "admin123",
+      "name": "Admin User",
+      "role": "admin"
+    }
+  ],
+  "employees": [
+    {
+      "id": "1",
+      "name": "Ansh Saini",
+      "position": "Software Engineer",
+      "salary": "85000",
+      "email": "ansh@company.com",
+      "status": "Active"
+    },
+    {
+      "id": "2",
+      "name": "Yug Arora",
+      "position": "Designer",
+      "salary": "70000",
+      "email": "yug@company.com",
+      "status": "Active"
+    },
+    {
+      "id": "3",
+      "name": "Manya Gupta",
+      "position": "Manager",
+      "salary": "95000",
+      "email": "manya@company.com",
+      "status": "Active"
+    },
+    {
+      "id": "4",
+      "name": "Kashish Rana",
+      "position": "Developer",
+      "salary": "80000",
+      "email": "kashish@company.com",
+      "status": "Active"
+    }
+  ],
+  "attendance": [
+    {
+      "id": "a1",
+      "employeeId": "1",
+      "date": "2026-04-04",
+      "status": "Present",
+      "clockIn": "09:00 AM",
+      "clockOut": "-"
+    }
+  ],
+  "payroll": []
+}

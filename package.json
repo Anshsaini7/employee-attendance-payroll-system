@@ -1,0 +1,8 @@
+{
+  "name": "employee-system",
+  "version": "1.0.0",
+  "description": "Employee Attendance & Payroll Management System",
+  "scripts": {
+    "dev": "node run.js"
+  }
+}
